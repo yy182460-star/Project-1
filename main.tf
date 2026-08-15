@@ -10,7 +10,7 @@ resource "aws_instance" "web" {
                 apt-get install -y docker.io
                 systemctl start docker
                 systemctl enable docker
-                docker run -d -p 80:80 dockerhub/image:latest
+                docker run -d -p 80:8000 9019966311/devops:v1
                 touch /var/lib/cloud/instance/app-ready
             EOF
 
